@@ -1,0 +1,30 @@
+:root{--ink:#0b1b3f;--muted:#4a5872;--blue:#1a73e8;--line:#dfe5ef;--bg:#fff;--soft:#f3f7fe;--ok:#137333;--bad:#c5221f}
+@media (prefers-color-scheme:dark){:root{--ink:#e8edf7;--muted:#a9b4c8;--blue:#8ab4f8;--line:#2c3446;--bg:#0f1420;--soft:#172033;--ok:#81c995;--bad:#f28b82}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 64px}
+header.site{border-bottom:1px solid var(--line)}
+header.site div{max-width:760px;margin:0 auto;padding:12px 16px;display:flex;justify-content:space-between;align-items:center}
+header.site a{color:var(--ink);text-decoration:none;font-weight:700}
+h1{font-size:1.75rem;line-height:1.25;margin:.4em 0 .3em}
+h2{font-size:1.25rem;margin:1.8em 0 .5em}
+p.lead{color:var(--muted);margin-top:0}
+.meta{font-size:.9rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.95rem}
+.tbl{overflow-x:auto;-webkit-overflow-scrolling:touch}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--soft)}
+.note{background:var(--soft);border-left:4px solid var(--blue);padding:10px 14px;border-radius:6px;margin:16px 0}
+.tool{border:1px solid var(--line);border-radius:12px;padding:16px;margin:16px 0}
+.tool label{display:block;font-weight:600;margin:8px 0 4px}
+.tool select,.tool input{font:inherit;max-width:100%}
+.result{margin-top:12px;font-size:.95rem}
+.ok{color:var(--ok);font-weight:700}.bad{color:var(--bad);font-weight:700}
+figure{margin:16px 0;text-align:center}
+figure img{max-width:260px;width:100%;border:1px solid var(--line);border-radius:12px}
+figcaption{font-size:.85rem;color:var(--muted)}
+.cta{display:inline-block;background:var(--blue);color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:600}
+@media (prefers-color-scheme:dark){.cta{color:#0f1420}}
+footer{max-width:760px;margin:0 auto;padding:16px;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line)}
+a{color:var(--blue)}
+@media (max-width:480px){th,td{padding:6px 7px;font-size:.88rem}}
