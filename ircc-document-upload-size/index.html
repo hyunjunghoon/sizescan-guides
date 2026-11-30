@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IRCC Document Upload Size Limit 2026: 4 MB or 5 MB per File</title>
+<meta name="description" content="IRCC upload limits by account: 4 MB per file (secure account, citizenship, PR Portal, Asylum Portal) or 5 MB (IRCC Portal), accepted formats, file name rules, and a 2 MB limit for passport copies. Check your file in the browser.">
+<link rel="canonical" href="https://hyunjunghoon.github.io/sizescan-guides/ircc-document-upload-size/">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site"><div><a href="../">Upload size guides</a><span class="meta">by the SizeScan developer</span></div></header>
+<main>
+<h1>IRCC document upload size: 4 MB or 5 MB per file (2026)</h1>
+<p class="lead">Immigration, Refugees and Citizenship Canada (IRCC) sets a different file size limit for each online account. Find yours below, then check your file before you upload.</p>
+<p class="meta">Checked 30 November 2026 against the IRCC Help Centre answers “Is there a file size limit for documents I upload to my account?” and “What file formats can I upload to my account?” (both modified 3 November 2026).</p>
+
+<h2>Limit and formats by account</h2>
+<div class="tbl"><table>
+<thead><tr><th>Account</th><th>Max per file</th><th>File formats</th></tr></thead>
+<tbody>
+<tr><td>IRCC Portal (and the new version)</td><td>5 MB</td><td>PDF, JPG, PNG, TIFF, DOC, DOCX</td></tr>
+<tr><td>IRCC secure account</td><td>4 MB</td><td>PDF, JPG, PNG, TIFF, DOC</td></tr>
+<tr><td>Permanent Residence Portal</td><td>4 MB</td><td>PDF (forms and supporting documents), JPG, JPEG, PNG, DOC, DOCX</td></tr>
+<tr><td>Online citizenship application</td><td>4 MB</td><td>PDF, JPG, JPEG, PNG, TIF, TIFF</td></tr>
+<tr><td>Asylum Portal</td><td>4 MB</td><td>PDF, JPG, PNG, TIFF, DOC, DOCX</td></tr>
+</tbody>
+</table></div>
+<div class="note"><b>Interest to sponsor form (parents and grandparents):</b> the copy of your passport or proof of status in Canada has a smaller limit, <b>2 MB</b>, and both sides of a card go into <b>one file</b>.</div>
+<p><b>File names:</b> IRCC allows only letters of the English or French alphabet, numbers, spaces, hyphens and a few symbols. A name such as <code>Passport-Smith.pdf</code> is safe; names in other scripts can be refused.</p>
+
+<h2>Check your file before uploading</h2>
+<div class="tool" data-checker>
+<label for="ircc-item">Which account?</label>
+<select id="ircc-item">
+<option data-max="5000" data-label="5 MB" data-ext="pdf,jpg,png,tif,tiff,doc,docx">IRCC Portal (5 MB)</option>
+<option data-max="4000" data-label="4 MB" data-ext="pdf,jpg,png,tif,tiff,doc">IRCC secure account (4 MB)</option>
+<option data-max="4000" data-label="4 MB" data-ext="pdf,jpg,jpeg,png,doc,docx">Permanent Residence Portal (4 MB)</option>
+<option data-max="4000" data-label="4 MB" data-ext="pdf,jpg,jpeg,png,tif,tiff">Online citizenship application (4 MB)</option>
+<option data-max="4000" data-label="4 MB" data-ext="pdf,jpg,png,tif,tiff,doc,docx">Asylum Portal (4 MB)</option>
+<option data-max="2000" data-label="2 MB" data-ext="pdf,jpg,png,tif,tiff,doc,docx">Interest to sponsor form: passport or status copy (2 MB)</option>
+</select>
+<label for="ircc-file">Pick the file</label>
+<input id="ircc-file" type="file" accept=".pdf,.jpg,.jpeg,.png,.tif,.tiff,.doc,.docx">
+<div class="result" aria-live="polite">The file stays on your device; this page only reads its size and name.</div>
+</div>
+<p class="meta">The checker treats 4 MB as 4,000,000 bytes and warns you when a file is only just under 4 MiB, so you stay safe either way.</p>
+
+<h2>Why a scan goes over the limit</h2>
+<ul>
+<li><b>Phone photos are big:</b> one page photographed on a phone is often 2–5 MB, so a three-page document can be 10 MB or more.</li>
+<li><b>Scanner apps save at high resolution</b> by default and keep every page in full colour.</li>
+<li><b>Wrong format:</b> iPhone photos are often HEIC, which is not on any of the lists above.</li>
+<li><b>Too much compression</b> makes small print unreadable. Keep the text sharp: the officer has to be able to read every line.</li>
+</ul>
+
+<h2>How to get a multi-page scan under 4 MB on your phone</h2>
+<p>Photograph each page flat, in daylight, and crop to the paper. Put all pages of one document in one PDF, then save it under the limit with a little margin (for example 3.5 MB for a 4 MB limit). With the SizeScan Android app (made by the developer of this page):</p>
+<ol>
+<li>Tap <b>Scan</b> and photograph each page, or tap <b>Photos</b> or <b>Reduce a PDF file</b> to bring in pages you already have.</li>
+<li>Tap the pencil icon (<b>Rename</b>) at the top and give the document an English name, such as <code>Passport-Smith</code>.</li>
+<li>Tap <b>Save / Share</b>, choose <b>PDF</b>, then <b>Custom</b> and enter <b>3500</b> KB as the maximum. For the 2 MB passport copy, pick <b>≤ 2 MB</b>.</li>
+<li>Tap <b>Create file</b>, then <b>Save to device</b>, and upload that file in your IRCC account.</li>
+</ol>
+<figure><img src="../img/export-range.jpg" width="240" height="468" alt="SizeScan export screen with PDF selected and a maximum file size chosen" loading="lazy"><figcaption>Choose PDF and a maximum size before creating the file</figcaption></figure>
+<p><a class="cta" href="https://play.google.com/store/apps/details?id=com.tallowbird.sizescan&amp;referrer=utm_source%3Dsizescan_site%26utm_campaign%3Dircc_upload_size">Get SizeScan on Google Play</a></p>
+<p class="meta">Free, works offline, files stay on your phone.</p>
+
+<h2>Source</h2>
+<p>IRCC Help Centre: “Is there a file size limit for documents I upload to my account?”, “What file formats can I upload to my account?” and “How do I make an electronic copy of my passport or proof of status in Canada document?” (all modified 3 November 2026). Official site: <a href="https://www.canada.ca/en/immigration-refugees-citizenship.html" rel="nofollow">canada.ca/immigration</a>. Limits can change; your account’s upload page has the final word.</p>
+</main>
+<footer>This page is written by the independent developer of SizeScan. It is not affiliated with, endorsed by or connected to IRCC or the Government of Canada.</footer>
+<script src="../checker.js"></script>
+</body>
+</html>
