@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NVC Document Upload Size Limit 2026: 2 MB per File, JPG or PDF</title>
+<meta name="description" content="NVC civil document uploads in CEAC: each file 2 MB or less, JPG, JPEG or PDF, all pages of a document in one file, colour documents in colour. Check your scan in the browser before uploading.">
+<link rel="canonical" href="https://hyunjunghoon.github.io/sizescan-guides/nvc-document-upload-size/">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site"><div><a href="../">Upload size guides</a><span class="meta">by the SizeScan developer</span></div></header>
+<main>
+<h1>NVC document upload size: 2 MB per file (2026)</h1>
+<p class="lead">For an immigrant visa, the National Visa Center (NVC) asks you to upload scans of your civil documents in CEAC. Each file has a 2 MB limit, and a multi-page document has to be one file. Here are the rules and a checker.</p>
+<p class="meta">Checked 3 December 2026 against the CEAC scanning and uploading tips page (ceac.state.gov/IV/Docs/Tips.aspx) and the U.S. Department of State scanning and uploading tips for NVC processing.</p>
+
+<h2>CEAC upload rules</h2>
+<div class="tbl"><table>
+<thead><tr><th>Rule</th><th>What the tips pages say</th></tr></thead>
+<tbody>
+<tr><td>File size</td><td>Each file (scanned document) <b>2 MB or less</b></td></tr>
+<tr><td>File types</td><td><b>.jpg, .jpeg, .pdf</b>. Zipped or password-protected files are not accepted</td></tr>
+<tr><td>Pages</td><td>One document per file. All pages of a multi-page document in <b>one file</b></td></tr>
+<tr><td>Colour</td><td>Colour documents scanned in <b>colour</b>, not black and white</td></tr>
+<tr><td>Resolution</td><td>Scan at <b>150 DPI</b>. Rescan at a higher resolution if you cannot read it</td></tr>
+<tr><td>Back side</td><td>Scan the back if it has stamps, seals or writing; skip blank backs</td></tr>
+<tr><td>Translations</td><td>A certified translation goes in the same file as the original document</td></tr>
+</tbody>
+</table></div>
+<div class="note"><b>Too big?</b> The CEAC tips page says to compress the file first, and to split a document into numbered parts (for example <code>Proof of Assets_1</code>, <code>_2</code>) only if it is still too large after compression.</div>
+
+<h2>Check your scan before uploading</h2>
+<div class="tool" data-checker>
+<label for="nvc-item">Rule</label>
+<select id="nvc-item">
+<option data-max="2000" data-label="2 MB" data-ext="pdf,jpg,jpeg">NVC / CEAC civil document (2 MB, JPG or PDF)</option>
+</select>
+<label for="nvc-file">Pick the file</label>
+<input id="nvc-file" type="file" accept=".pdf,.jpg,.jpeg">
+<div class="result" aria-live="polite">The file stays on your device; this page only reads its size and name.</div>
+</div>
+<p class="meta">The checker treats 2 MB as 2,000,000 bytes and warns you when a file is only just under 2 MiB, so you stay safe either way.</p>
+
+<h2>Why a scan ends up over 2 MB</h2>
+<ul>
+<li><b>Several pages in colour:</b> a birth certificate with a stamped back side, plus its translation, is already three or four pages in one file.</li>
+<li><b>Phone photos are large:</b> one page photographed on a phone is often 2–5 MB on its own.</li>
+<li><b>High resolution:</b> 150 DPI is enough. Scanning at 300 or 600 DPI makes the file several times bigger.</li>
+<li><b>Splitting too early:</b> splitting one document into many files makes review harder; compress first.</li>
+</ul>
+
+<h2>How to get a multi-page colour scan under 2 MB on your phone</h2>
+<p>Photograph each page flat in daylight, crop to the paper, keep the pages in order (original first, then the certified translation), and save everything as one PDF under 2 MB. With the SizeScan Android app (made by the developer of this page):</p>
+<ol>
+<li>Tap <b>Scan</b> and photograph each page, or tap <b>Photos</b> or <b>Reduce a PDF file</b> for pages you already have.</li>
+<li>Tap the pencil icon (<b>Rename</b>) and use a clear name such as <code>Birth Certificate - Maria</code>.</li>
+<li>Tap <b>Save / Share</b>, choose <b>PDF</b> and <b>≤ 2 MB</b>, then <b>Create file</b>.</li>
+<li>Tap <b>Save to device</b> and upload that file in CEAC. Pages stay in colour.</li>
+</ol>
+<figure><img src="../img/export-range.jpg" width="240" height="468" alt="SizeScan export screen with PDF selected and a maximum file size chosen" loading="lazy"><figcaption>Pick PDF and ≤ 2 MB before creating the file</figcaption></figure>
+<p><a class="cta" href="https://play.google.com/store/apps/details?id=com.tallowbird.sizescan&amp;referrer=utm_source%3Dsizescan_site%26utm_campaign%3Dnvc_upload_size">Get SizeScan on Google Play</a></p>
+<p class="meta">Free, works offline, files stay on your phone.</p>
+
+<h2>Source</h2>
+<p>CEAC scanning and uploading tips (<a href="https://ceac.state.gov/IV/Docs/Tips.aspx" rel="nofollow">ceac.state.gov/IV/Docs/Tips.aspx</a>) and the U.S. Department of State “Scanning and Uploading Tips” for NVC processing. Requirements can change; follow the instructions in your own CEAC account.</p>
+</main>
+<footer>This page is written by the independent developer of SizeScan. It is not affiliated with, endorsed by or connected to the U.S. Department of State, the National Visa Center or any government body.</footer>
+<script src="../checker.js"></script>
+</body>
+</html>
