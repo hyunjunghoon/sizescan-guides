@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ImmiAccount Upload Size Limit 2026: 5 MB per File, Accepted File Types</title>
+<meta name="description" content="ImmiAccount attachments for Australian visa and citizenship applications: 5 MB per file, the accepted file types, no compressed or encrypted PDFs, and multi-page documents as one PDF. Check your file in the browser first.">
+<link rel="canonical" href="https://hyunjunghoon.github.io/sizescan-guides/immiaccount-document-upload-size/">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site"><div><a href="../">Upload size guides</a><span class="meta">by the SizeScan developer</span></div></header>
+<main>
+<h1>ImmiAccount upload size limit: 5 MB per file (2026)</h1>
+<p class="lead">When you apply for an Australian visa or citizenship in ImmiAccount, each attachment can be up to 5 MB, and only some file types are accepted. Here are the rules from the Department of Home Affairs help pages, and a checker for your file.</p>
+<p class="meta">Checked 14 December 2026 against the ImmiAccount help pages “Attach documents” and “How to attach documents before submitting a visa application” on immi.homeaffairs.gov.au.</p>
+
+<h2>Size and file types by application</h2>
+<div class="tbl"><table>
+<thead><tr><th>Application</th><th>Size per file</th><th>Accepted file types</th></tr></thead>
+<tbody>
+<tr><td>Visa applications (also sponsorship and nomination)</td><td><b>5 MB</b></td><td>bmp, dcm, doc, docx, dot, gif, jpg, pdf, png, ppt, pptx, rtf, txt, xls, xlsx</td></tr>
+<tr><td>Citizenship applications</td><td><b>5 MB</b></td><td>bmp, gif, jpg, jpeg, pdf, png</td></tr>
+</tbody>
+</table></div>
+<div class="note"><b>Not accepted:</b> compressed files (such as .zip) and encrypted (password-protected) PDF files. HEIC and TIFF are not on either list, so convert phone photos to JPG or PDF first.</div>
+
+<h2>Other attachment rules</h2>
+<div class="tbl"><table>
+<thead><tr><th>Rule</th><th>What the help pages say</th></tr></thead>
+<tbody>
+<tr><td>Multi-page documents</td><td>Put all pages of a document in <b>one PDF</b></td></tr>
+<tr><td>Both sides</td><td>Scan each document separately and include <b>both sides</b></td></tr>
+<tr><td>Colour</td><td>If the original is in colour, scan it <b>in colour</b></td></tr>
+<tr><td>Number of files</td><td>Visa applications: <b>30 to 60 files</b>, depending on the application type</td></tr>
+<tr><td>Quality</td><td>Low-quality scans may delay processing</td></tr>
+<tr><td>Before you submit</td><td>Attached files are kept for <b>30 days</b>; if you do not submit by then, they are deleted</td></tr>
+<tr><td>Citizenship</td><td>Scan the original, not a photocopy or a certified copy</td></tr>
+</tbody>
+</table></div>
+<p>Because the number of files is limited, one PDF per document matters: a four-page bank statement uploaded as four photos uses four of your 30–60 slots.</p>
+
+<h2>Check your file before uploading</h2>
+<div class="tool" data-checker>
+<label for="immi-item">Application</label>
+<select id="immi-item">
+<option data-max="5000" data-label="5 MB" data-ext="bmp,dcm,doc,docx,dot,gif,jpg,pdf,png,ppt,pptx,rtf,txt,xls,xlsx">Visa, sponsorship or nomination (5 MB)</option>
+<option data-max="5000" data-label="5 MB" data-ext="bmp,gif,jpg,jpeg,pdf,png">Citizenship (5 MB)</option>
+</select>
+<label for="immi-file">Pick the file</label>
+<input id="immi-file" type="file">
+<div class="result" aria-live="polite">The file stays on your device; this page only reads its size and name.</div>
+</div>
+<p class="meta">The checker treats 5 MB as 5,000,000 bytes and warns you when a file is only just under 5 MiB, so you stay safe either way. Note that the visa list names jpg but not jpeg.</p>
+
+<h2>Why a file ends up over 5 MB</h2>
+<ul>
+<li><b>Many pages in one PDF:</b> a passport with stamped pages, or several months of bank statements, adds up quickly in colour.</li>
+<li><b>Phone photos:</b> one photographed page is often 2–5 MB on its own, so a few pages in one PDF can pass 5 MB.</li>
+<li><b>High resolution:</b> scanning at 300 or 600 DPI makes a file several times bigger than it needs to be to stay readable.</li>
+</ul>
+
+<h2>How to get a multi-page colour scan under 5 MB on your phone</h2>
+<p>Photograph each page flat in good light, crop to the paper, keep both sides and the page order, and save the document as one PDF with some room under 5 MB. With the SizeScan Android app (made by the developer of this page):</p>
+<ol>
+<li>Tap <b>Scan</b> and photograph each page, or tap <b>Photos</b> or <b>Reduce a PDF file</b> for pages you already have.</li>
+<li>Tap the pencil icon (<b>Rename</b>) and use a clear name such as <code>Bank statement Jan-Apr</code>.</li>
+<li>Tap <b>Save / Share</b>, choose <b>PDF</b> and <b>≤ 4 MB</b> to leave a margin under the 5 MB limit, then <b>Create file</b>.</li>
+<li>Tap <b>Save to device</b> and attach that file in ImmiAccount. Pages stay in colour.</li>
+</ol>
+<figure><img src="../img/export-range.jpg" width="240" height="468" alt="SizeScan export screen with PDF selected and a maximum file size chosen" loading="lazy"><figcaption>Pick PDF and a maximum size before creating the file</figcaption></figure>
+<p><a class="cta" href="https://play.google.com/store/apps/details?id=com.tallowbird.sizescan&amp;referrer=utm_source%3Dsizescan_site%26utm_campaign%3Dimmiaccount_upload_size">Get SizeScan on Google Play</a></p>
+<p class="meta">Free, works offline, files stay on your phone.</p>
+
+<h2>Source</h2>
+<p>Department of Home Affairs ImmiAccount help: “Attach documents” (<a href="https://immi.homeaffairs.gov.au/help-text/eplus/Pages/elp-h1075.aspx" rel="nofollow">immi.homeaffairs.gov.au/help-text/eplus/Pages/elp-h1075.aspx</a>) and “How to attach documents before submitting a visa application” (<a href="https://immi.homeaffairs.gov.au/help-text/eplus/Pages/elp-h2526.aspx" rel="nofollow">elp-h2526.aspx</a>). Requirements can change; follow the instructions in your own ImmiAccount application.</p>
+<p>Other immigration guides: <a href="../ircc-document-upload-size/">IRCC (Canada), 4 MB or 5 MB</a> · <a href="../nvc-document-upload-size/">NVC (U.S. immigrant visa), 2 MB</a></p>
+</main>
+<footer>This page is written by the independent developer of SizeScan. It is not affiliated with, endorsed by or connected to the Australian Government, the Department of Home Affairs or any government body.</footer>
+<script src="../checker.js"></script>
+</body>
+</html>
