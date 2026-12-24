@@ -13,7 +13,7 @@
 <main>
 <h1>NVC document upload size: 2 MB per file (2026)</h1>
 <p class="lead">For an immigrant visa, the National Visa Center (NVC) asks you to upload scans of your civil documents in CEAC. Each file has a 2 MB limit, and a multi-page document has to be one file. Here are the rules and a checker.</p>
-<p class="meta">Checked 3 December 2026 against the CEAC scanning and uploading tips page (ceac.state.gov/IV/Docs/Tips.aspx) and the U.S. Department of State scanning and uploading tips for NVC processing.</p>
+<p class="meta">Checked 3 December 2026 against the CEAC scanning and uploading tips page (ceac.state.gov/IV/Docs/Tips.aspx) and the U.S. Department of State scanning and uploading tips for NVC processing. Measurements added 24 December 2026.</p>
 
 <h2>CEAC upload rules</h2>
 <div class="tbl"><table>
@@ -46,9 +46,29 @@
 <ul>
 <li><b>Several pages in colour:</b> a birth certificate with a stamped back side, plus its translation, is already three or four pages in one file.</li>
 <li><b>Phone photos are large:</b> one page photographed on a phone is often 2–5 MB on its own.</li>
-<li><b>High resolution:</b> 150 DPI is enough. Scanning at 300 or 600 DPI makes the file several times bigger.</li>
+<li><b>High resolution:</b> 150 DPI is enough. In <a href="#measured">our test</a> the same four pages made a file 3 times as large at 300 DPI and 14 times as large at 600 DPI.</li>
 <li><b>Splitting too early:</b> splitting one document into many files makes review harder; compress first.</li>
 </ul>
+
+<h2 id="measured">Measured: one 4-page document at 96 to 600 DPI</h2>
+<p>How high can the resolution go before the file passes 2 MB? We made a sample document for this page: a colour certificate with a patterned background, its stamped back side and a two-page translation. Then we saved it as one PDF at different resolutions.</p>
+<figure><img src="../img/nvc-sample-4-pages.jpg" width="1000" height="350" style="max-width:100%;height:auto" alt="The four sample pages: certificate with a patterned background, back side with a stamp, and two translation pages" loading="lazy"><figcaption>The sample document. All names on it are invented.</figcaption></figure>
+<div class="tbl"><table>
+<thead><tr><th>Resolution</th><th>4 pages in one PDF</th><th>2 MB or less?</th><th>Small print</th></tr></thead>
+<tbody>
+<tr><td>96 DPI</td><td>0.62 MB</td><td>Yes</td><td>8-point text readable, 6-point text only in part (61 of 75 words)</td></tr>
+<tr><td><b>150 DPI</b></td><td><b>1.39 MB</b></td><td><b>Yes</b></td><td>All words readable, down to 6-point text</td></tr>
+<tr><td>200 DPI</td><td>2.24 MB</td><td>No</td><td>All words readable</td></tr>
+<tr><td>300 DPI</td><td>4.44 MB</td><td>No</td><td>All words readable</td></tr>
+<tr><td>600 DPI</td><td>20.0 MB</td><td>No</td><td>All words readable</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li><b>150 DPI is a good starting point.</b> It is what the tips pages ask for, it left 0.6 MB to spare, and a higher resolution did not make any more words readable.</li>
+<li><b>Patterned paper costs more than plain paper.</b> At 150 DPI the certificate page took 0.46 MB and a full page of translation 0.31 MB. That is about four certificate pages, or six text pages, in one file.</li>
+<li><b>JPG quality counts as much as resolution.</b> The 150 DPI file was 0.93 MB at quality 60, 1.39 MB at quality 80 and 2.06 MB at quality 90. If your scanner has a quality setting, try 80 before you lower the resolution.</li>
+</ul>
+<p class="meta">How we measured: the sample pages were drawn on a computer with the grain of a flatbed scan added, then stored as A4 colour JPGs (quality 80 in the table) in a PDF. 1 MB = 1,000,000 bytes. “Readable” means that the text recognition program Tesseract read the word correctly. Real scans vary with the paper and the scanner, so check your own file with the checker above.</p>
 
 <h2>How to get a multi-page colour scan under 2 MB on your phone</h2>
 <p>Photograph each page flat in daylight, crop to the paper, keep the pages in order (original first, then the certified translation), and save everything as one PDF under 2 MB. With the SizeScan Android app (made by the developer of this page):</p>
