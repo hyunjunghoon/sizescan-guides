@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ImmiAccount Upload Size Limit 2026: 5 MB per File, Accepted File Types</title>
-<meta name="description" content="ImmiAccount attachments for Australian visa and citizenship applications: 5 MB per file, the accepted file types, no compressed or encrypted PDFs, and multi-page documents as one PDF. Check your file in the browser first.">
+<meta name="description" content="ImmiAccount attachments: up to 5 MB per file. See the accepted file types and how many scanned pages fit in one 5 MB PDF, and check your file first.">
 <link rel="canonical" href="https://hyunjunghoon.github.io/sizescan-guides/immiaccount-document-upload-size/">
 <link rel="stylesheet" href="../style.css">
 </head>
@@ -13,7 +13,7 @@
 <main>
 <h1>ImmiAccount upload size limit: 5 MB per file (2026)</h1>
 <p class="lead">When you apply for an Australian visa or citizenship in ImmiAccount, each attachment can be up to 5 MB, and only some file types are accepted. Here are the rules from the Department of Home Affairs help pages, and a checker for your file.</p>
-<p class="meta">Checked 14 December 2026 against the ImmiAccount help pages “Attach documents” and “How to attach documents before submitting a visa application” on immi.homeaffairs.gov.au.</p>
+<p class="meta">Checked 14 December 2026 against the ImmiAccount help pages “Attach documents” and “How to attach documents before submitting a visa application” on immi.homeaffairs.gov.au. Measurements added 28 December 2026.</p>
 
 <h2>Size and file types by application</h2>
 <div class="tbl"><table>
@@ -59,6 +59,25 @@
 <li><b>Phone photos:</b> one photographed page is often 2–5 MB on its own, so a few pages in one PDF can pass 5 MB.</li>
 <li><b>High resolution:</b> scanning at 300 or 600 DPI makes a file several times bigger than it needs to be to stay readable.</li>
 </ul>
+
+<h2 id="measured">Measured: how many scanned pages fit in 5 MB</h2>
+<p>All pages of a document go into one PDF, so the scan resolution decides how long that document can be. We made two sample A4 pages for this guide: a bank statement page with 34 rows of small print, and a certificate page with a patterned background. Then we saved them in colour at different resolutions and counted how many copies fit in one 5 MB PDF.</p>
+<figure><img src="../img/immi-sample-pages.jpg" width="978" height="688" style="max-width:100%;height:auto" alt="The two sample pages: a bank statement page with rows of small print and a certificate page with a patterned background" loading="lazy"><figcaption>The sample pages. All names and numbers on them are invented.</figcaption></figure>
+<div class="tbl"><table>
+<thead><tr><th>Resolution</th><th>Bank statement page</th><th>Certificate page</th></tr></thead>
+<tbody>
+<tr><td><b>150 DPI</b></td><td>0.22 MB each, <b>23 pages</b> fit</td><td>0.46 MB each, <b>10 pages</b> fit</td></tr>
+<tr><td>200 DPI</td><td>0.34 MB each, 14 pages fit</td><td>0.76 MB each, 6 pages fit</td></tr>
+<tr><td>300 DPI</td><td>0.74 MB each, 6 pages fit</td><td>1.46 MB each, 3 pages fit</td></tr>
+<tr><td>600 DPI</td><td>4.08 MB each, 1 page fits</td><td>5.98 MB, too big on its own</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li><b>150 DPI kept the statement readable.</b> All 145 words and 68 amounts in the 8-point rows were still read correctly, and 23 pages fitted in one file.</li>
+<li><b>300 DPI takes more than three times the space.</b> The same 5 MB then holds 6 statement pages instead of 23.</li>
+<li><b>JPG quality matters too.</b> At 150 DPI the statement page was 0.14 MB at quality 60, 0.22 MB at quality 80 and 0.33 MB at quality 90.</li>
+</ul>
+<p class="meta">How we measured: the sample pages were drawn on a computer with the grain of a flatbed scan added, then stored as A4 colour JPGs (quality 80 in the table) in a PDF. 1 MB = 1,000,000 bytes. “Read correctly” means that the text recognition program Tesseract got the word or amount right. Real scans vary with the paper and the scanner, so check your own file with the checker above.</p>
 
 <h2>How to get a multi-page colour scan under 5 MB on your phone</h2>
 <p>Photograph each page flat in good light, crop to the paper, keep both sides and the page order, and save the document as one PDF with some room under 5 MB. With the SizeScan Android app (made by the developer of this page):</p>
